@@ -1,0 +1,568 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #09070b;
+    color: #ffffff;
+    font-family: "Poppins", sans-serif;
+    overflow-x: hidden;
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    position: relative;
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            circle at 50% 40%,
+            #3a172d 0%,
+            #170b16 35%,
+            #09070b 70%
+        );
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    padding: 30px;
+}
+
+.small-text {
+    letter-spacing: 6px;
+    font-size: 12px;
+    color: #d9a6bd;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(60px, 10vw, 120px);
+    line-height: 0.9;
+    font-weight: 500;
+}
+
+.hero h1 span {
+    color: #e8a9c2;
+    font-style: italic;
+}
+
+.subtitle {
+    margin-top: 30px;
+    color: #c5b7c0;
+    font-size: 15px;
+}
+
+
+/* =========================
+   BUTTON
+========================= */
+
+button {
+    margin-top: 35px;
+
+    padding: 15px 32px;
+
+    border: 1px solid #c9799d;
+    border-radius: 50px;
+
+    background: transparent;
+    color: white;
+
+    font-family: "Poppins", sans-serif;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #c9799d;
+    transform: translateY(-3px);
+}
+
+
+/* =========================
+   SCROLL
+========================= */
+
+.scroll-hint {
+    position: absolute;
+
+    bottom: 25px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    color: #aa8b9b;
+
+    font-size: 25px;
+
+    animation: bounce 2s infinite;
+}
+
+
+/* =========================
+   SECTIONS
+========================= */
+
+.section {
+    min-height: 100vh;
+
+    padding: 120px 8%;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    background: #0c090e;
+}
+
+.section-label {
+    color: #c9799d;
+
+    letter-spacing: 4px;
+
+    font-size: 11px;
+
+    margin-bottom: 25px;
+}
+
+.section h2 {
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: clamp(45px, 7vw, 80px);
+
+    font-weight: 500;
+
+    line-height: 1;
+
+    margin-bottom: 50px;
+}
+
+
+/* =========================
+   LETTER
+========================= */
+
+.letter {
+    max-width: 700px;
+
+    color: #c9bec5;
+
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: 23px;
+
+    line-height: 1.7;
+}
+
+.letter p {
+    margin-bottom: 25px;
+}
+
+.highlight {
+    color: #e8a9c2;
+
+    font-size: 32px;
+
+    font-style: italic;
+}
+
+
+/* =========================
+   CARDS
+========================= */
+
+.cards {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 25px;
+}
+
+.card {
+    padding: 35px;
+
+    border: 1px solid #2d2029;
+
+    background: rgba(255, 255, 255, 0.02);
+
+    transition: 0.4s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+
+    border-color: #a85c7f;
+}
+
+.card span {
+    color: #a85c7f;
+
+    font-size: 12px;
+}
+
+.card h3 {
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: 35px;
+
+    margin: 25px 0 15px;
+}
+
+.card p {
+    color: #aaa0a7;
+
+    line-height: 1.7;
+
+    font-size: 14px;
+}
+
+
+/* =========================
+   BIRTHDAY
+========================= */
+
+.birthday {
+    min-height: 100vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    padding: 50px;
+
+    background:
+        radial-gradient(
+            circle at center,
+            #421b33 0%,
+            #160b14 45%,
+            #09070b 80%
+        );
+}
+
+.birthday-content {
+    max-width: 700px;
+}
+
+.cake {
+    font-size: 70px;
+
+    margin-bottom: 20px;
+
+    animation: float 3s ease-in-out infinite;
+}
+
+.birthday h2 {
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: clamp(55px, 9vw, 100px);
+
+    line-height: 0.9;
+
+    margin-bottom: 40px;
+}
+
+.birthday p {
+    color: #c6bac2;
+
+    line-height: 1.8;
+
+    margin-bottom: 25px;
+}
+
+.final-line {
+    color: #e8a9c2 !important;
+
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: 28px;
+
+    font-style: italic;
+}
+
+
+/* =========================
+   ONE LAST WISH
+========================= */
+
+.unblock {
+    min-height: 80vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    padding: 40px 25px;
+
+    background:
+        radial-gradient(
+            circle at center,
+            #24111e 0%,
+            #0c090e 65%
+        );
+}
+
+.unblock-content {
+    max-width: 650px;
+}
+
+.unblock h2 {
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: clamp(50px, 8vw, 85px);
+
+    font-weight: 500;
+
+    margin-bottom: 35px;
+}
+
+.unblock-content > p:not(.section-label):not(.unblock-final) {
+    color: #bdb0b8;
+
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: 23px;
+
+    line-height: 1.7;
+
+    margin-bottom: 25px;
+}
+
+.unblock-final {
+    margin-top: 40px;
+
+    color: #e8a9c2;
+
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: 27px;
+
+    font-style: italic;
+}
+
+
+/* =========================
+   FINAL
+========================= */
+
+.final {
+    min-height: 80vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    background: #050407;
+}
+
+.final p {
+    color: #9f929b;
+}
+
+.final h2 {
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: clamp(50px, 8vw, 90px);
+
+    font-weight: 500;
+
+    margin: 20px 0;
+}
+
+.heart {
+    color: #d77a9e;
+
+    font-size: 55px;
+
+    animation: heartbeat 1.5s infinite;
+}
+
+.signature {
+    margin-top: 25px;
+
+    font-size: 12px;
+
+    letter-spacing: 2px;
+}
+
+
+/* =========================
+   SCROLL ANIMATION
+========================= */
+
+.hidden {
+    opacity: 0;
+
+    transform: translateY(50px);
+
+    transition: 1.2s ease;
+}
+
+.show {
+    opacity: 1;
+
+    transform: translateY(0);
+}
+
+
+/* =========================
+   FLOATING HEARTS
+========================= */
+
+.heart-float {
+    position: fixed;
+
+    bottom: -30px;
+
+    color: #c9799d;
+
+    pointer-events: none;
+
+    animation: rise 7s linear forwards;
+
+    z-index: 10;
+}
+
+
+/* =========================
+   ANIMATIONS
+========================= */
+
+@keyframes bounce {
+
+    0%,
+    100% {
+        transform: translate(-50%, 0);
+    }
+
+    50% {
+        transform: translate(-50%, 10px);
+    }
+}
+
+@keyframes float {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+@keyframes heartbeat {
+
+    0% {
+        transform: scale(1);
+    }
+
+    25% {
+        transform: scale(1.15);
+    }
+
+    40% {
+        transform: scale(1);
+    }
+
+    60% {
+        transform: scale(1.15);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+@keyframes rise {
+
+    0% {
+        opacity: 0;
+
+        transform:
+            translateY(0)
+            rotate(0);
+    }
+
+    20% {
+        opacity: 0.7;
+    }
+
+    100% {
+        opacity: 0;
+
+        transform:
+            translateY(-110vh)
+            rotate(30deg);
+    }
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 700px) {
+
+    .section {
+        padding: 90px 25px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .letter {
+        font-size: 20px;
+    }
+
+    .hero h1 {
+        font-size: 65px;
+    }
+
+    .birthday {
+        padding: 30px;
+    }
+
+    .unblock h2 {
+        font-size: 55px;
+    }
+
+}
